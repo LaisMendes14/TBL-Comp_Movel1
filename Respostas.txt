@@ -1,0 +1,15 @@
+Exemplo 1 – Column:
+o Center centraliza a Column inteira na tela. o mainAxisAlignment.center também centraliza os itens no eixo vertical que é o eixo principal da Column.
+os textos ficam alinhados à esquerda por causa do crossAxisAlignment.start, porque o eixo cruzado da Column é o horizontal, então start joga pra esquerda.
+
+Exemplo 2 – Row:
+o spaceBetween coloca espaço entre os icones, tipo o primeiro vai pra esquerda total e o ultimo pra direita, e o do meio fica no centro.
+se trocar pra spaceAround cada icone ganha um espaço ao redor dele, mas nas bordas da tela o espaço fica pela metade comparado com o espaço entre os icones.
+
+Diferença entre EdgeInsets:
+EdgeInsets.all(16) coloca o mesmo espaçamento nos 4 lados.
+EdgeInsets.symmetric da pra colocar um valor pro horizontal e outro pro vertical, tipo horizontal: 16 e vertical: 8.
+EdgeInsets.only voce escolhe qual lado quer colocar espaçamento, tipo so na esquerda ou so em cima, os outros ficam zero.
+
+MediaQuery:
+não é bom usar largura fixa porque cada celular tem um tamanho de tela diferente, se colocar tipo width: 300 pode ficar estranho em outros aparelhos. usando MediaQuery.of(context).size.width * 0.8 o widget sempre vai ocupar 80% da tela independente do celular.
